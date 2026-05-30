@@ -1,0 +1,94 @@
+.counter-wrapper {
+  min-height: 100vh;
+  background: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+.counter-box {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e0e0e0;
+  padding: 2.5rem 2rem;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+.counter-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: #1a1a1a;
+}
+.counter-sub {
+  font-size: 13px;
+  color: #aaa;
+  margin-bottom: 2rem;
+}
+.count-display {
+  font-size: 80px;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #534ab7;
+  transition: color 0.3s;
+  line-height: 1;
+}
+.count-display.positive { color: #0f6e56; }
+.count-display.negative { color: #a32d2d; }
+.step-section { margin-bottom: 1.5rem; }
+.step-label {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #aaa;
+  margin-bottom: 10px;
+}
+.step-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+.step-btn {
+  width: 48px;
+  height: 38px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #555;
+  transition: all 0.2s;
+}
+.step-btn:hover {
+  border-color: #534ab7;
+  color: #534ab7;
+}
+.step-active {
+  background: #eeedfe;
+  border-color: #534ab7;
+  color: #534ab7;
+}
+.action-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+.btn {
+  flex: 1;
+  padding: 11px 8px;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.btn:hover { opacity: 0.85; }
+.btn-increment { background: #0f6e56; color: white; }
+.btn-decrement { background: #a32d2d; color: white; }
+.btn-reset     { background: #f0f0f0; color: #555;  }
+.counter-info  { font-size: 13px; color: #aaa; }
+.counter-info strong { color: #534ab7; }
